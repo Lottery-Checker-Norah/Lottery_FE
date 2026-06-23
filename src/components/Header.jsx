@@ -2,17 +2,17 @@ import { Ticket } from 'lucide-react';
 
 export default function Header() {
   return (
-    <header className="bg-gradient-to-r from-red-700 to-red-600 text-white shadow-md sticky top-0 z-20">
-      <div className="max-w-md mx-auto px-4 py-3.5 flex items-center justify-between">
-        <div className="flex items-center gap-2.5">
-          <div className="bg-white/20 p-1.5 rounded-lg backdrop-blur-sm">
-            <Ticket className="w-6 h-6 text-yellow-300 transform -rotate-12" />
+    <header className="bg-gradient-to-r from-primary-600 to-primary-500 text-white shadow-lg sticky top-0 z-20">
+      <div className="max-w-3xl mx-auto px-4 py-4 flex items-center justify-between">
+        <div className="flex items-center gap-3">
+          <div className="bg-white/20 p-2 rounded-lg backdrop-blur-sm hover:bg-white/30 transition-colors">
+            <Ticket className="w-7 h-7 text-amber-200 transform -rotate-12" />
           </div>
           <div>
-            <h1 className="text-lg font-extrabold tracking-tight leading-tight uppercase">
-              Vina<span className="text-yellow-300">Lottery</span>
+            <h1 className="text-xl font-extrabold tracking-tight leading-tight uppercase">
+              Vina<span className="text-amber-200">Lottery</span>
             </h1>
-            <p className="text-[10px] text-red-100 font-medium tracking-widest uppercase">Cổng dò vé số & dữ liệu XSKT</p>
+            <p className="text-[11px] text-primary-100 font-medium tracking-widest uppercase">Cổng dò vé số & thống kê XSKT</p>
           </div>
         </div>
       </div>

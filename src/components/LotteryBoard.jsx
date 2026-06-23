@@ -31,18 +31,18 @@ const renderPrizeNumbers = (value, config) => {
 
 export default function LotteryBoard({ boardResults, boardDate, loadingBoard }) {
   return (
-    <div className="bg-white rounded-2xl shadow-md border border-slate-200 overflow-hidden mt-6">
-      <div className="bg-red-700 text-white px-4 py-3 flex items-center justify-between font-bold text-sm tracking-wide">
-        <div className="flex items-center gap-2">
-          <TableProperties className="w-4 h-4 text-yellow-300" />
+    <div className="bg-white rounded-2xl shadow-lg border border-slate-200 overflow-hidden">
+      <div className="bg-gradient-to-r from-primary-600 to-primary-500 text-white px-6 py-4 flex items-center justify-between font-bold text-base tracking-wide">
+        <div className="flex items-center gap-3">
+          <TableProperties className="w-5 h-5 text-amber-200" />
           <span>KẾT QUẢ XỔ SỐ MIỀN NAM</span>
         </div>
-        <span className="text-xs text-red-100 font-normal">Xem bảng tỉnh...</span>
+        <span className="text-xs text-primary-100 font-normal">Xem bảng tỉnh...</span>
       </div>
 
       {loadingBoard ? (
-        <div className="flex items-center justify-center py-12 bg-white">
-          <Loader2 className="w-8 h-8 text-red-600 animate-spin mr-2" />
+        <div className="flex items-center justify-center py-16 bg-white">
+          <Loader2 className="w-8 h-8 text-primary-600 animate-spin mr-3" />
           <span className="text-sm font-bold text-slate-500">Đang tải bảng kết quả...</span>
         </div>
       ) : boardResults.length > 0 ? (

@@ -129,11 +129,11 @@ export default function App() {
   };
 
   return (
-    <div className="min-h-screen bg-slate-100 text-slate-850 font-sans pb-12 selection:bg-red-200">
+    <div className="min-h-screen bg-gradient-to-b from-slate-50 to-slate-100 text-slate-800 font-sans pb-16 selection:bg-primary-200">
       <Header />
       <HeroBanner show={!result} />
 
-      <main className="max-w-md mx-auto px-4 -mt-4 relative z-10 space-y-5">
+      <main className={`max-w-3xl mx-auto px-4 relative z-10 space-y-6 ${result ? 'pt-6' : '-mt-6'}`}>
         {!result && (
           <TabSwitcher
             activeTab={activeTab}
